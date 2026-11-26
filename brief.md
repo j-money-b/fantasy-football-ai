@@ -1,14 +1,15 @@
 # Week 12 Brief
 
-`Last successful run: 2026-11-24 17:57 UTC`
+`Last successful run: 2026-11-26 17:06 UTC`
 
 > [!IMPORTANT]
 > **Do this:**
 >
-> 1. **Start Stefon Diggs** instead of DJ Moore -- Stefon Diggs projects 13.3 vs. 12.3 for DJ Moore.
-> 2. **Add Tampa Bay Buccaneers, drop Buffalo Bills** -- bid $1 before Wednesday ~3am ET.
+> 1. **Start Tyler Warren** instead of Hunter Henry -- Tyler Warren projects 10.3 vs. 8.8 for Hunter Henry.
+> 2. **Start Stefon Diggs** instead of DJ Moore -- Stefon Diggs projects 13.1 vs. 10.0 for DJ Moore.
+> 3. **Add Tampa Bay Buccaneers, drop Buffalo Bills** -- add now as a free agent (if he's on waivers, bid $1).
 >
-> *Waivers run Wednesday ~3am ET. Place these as FAAB bids in Sleeper before then -- highest bid wins, and you only pay if you win.*
+> *Waivers already ran this week, so unclaimed players are free agents: tap Add in Sleeper, no bid needed, first come first served. (If Sleeper shows a waiver clock on him instead, he was just dropped -- bid the amount shown.)*
 
 ---
 
@@ -16,31 +17,32 @@
 
 **Changes to make in Sleeper**
 
-- **Start Stefon Diggs** (WR), **bench DJ Moore** -- Stefon Diggs projects 13.3 vs. 12.3 for DJ Moore.
+- **Start Tyler Warren** (TE), **bench Hunter Henry** -- Tyler Warren projects 10.3 vs. 8.8 for Hunter Henry.
+- **Start Stefon Diggs** (WR), **bench DJ Moore** -- Stefon Diggs projects 13.1 vs. 10.0 for DJ Moore.
 
-**Best lineup: 120.9 pts**
+**Best lineup: 119.7 pts**
 
 | Slot | Player | Proj | |
 |:--|:--|--:|:--|
-| **QB** | Jayden Daniels `WAS` | **22.5** | `████████████` |
-| **RB** | Ashton Jeanty `LV` | **13.5** | `███████░░░░░` |
-| **RB** | Chuba Hubbard `CAR` | **14.8** | `████████░░░░` |
-| **WR** | Stefon Diggs `WAS` | **13.3** | `███████░░░░░` |
-| **WR** | Drake London `ATL` **[Questionable (Head)]** | **14.7** | `████████░░░░` |
-| **TE** | Tyler Warren `IND` | **10.4** | `██████░░░░░░` |
-| **FLEX** | Bijan Robinson `ATL` | **18.4** | `██████████░░` |
-| **K** | Ka'imi Fairbairn `HOU` | **7.3** | `████░░░░░░░░` |
-| **DEF** | Buffalo Bills `BUF` | **6.0** | `███░░░░░░░░░` |
+| **QB** | Jayden Daniels `WAS` | **21.9** | `████████████` |
+| **RB** | Ashton Jeanty `LV` | **13.0** | `███████░░░░░` |
+| **RB** | Chuba Hubbard `CAR` | **15.6** | `█████████░░░` |
+| **WR** | Stefon Diggs `WAS` **[Questionable (Personal)]** | **13.1** | `███████░░░░░` |
+| **WR** | Drake London `ATL` | **14.5** | `████████░░░░` |
+| **TE** | Tyler Warren `IND` | **10.3** | `██████░░░░░░` |
+| **FLEX** | Bijan Robinson `ATL` | **18.0** | `██████████░░` |
+| **K** | Ka'imi Fairbairn `HOU` | **7.4** | `████░░░░░░░░` |
+| **DEF** | Buffalo Bills `BUF` | **5.9** | `███░░░░░░░░░` |
 
 **Bench**
 
 | Player | Proj | |
 |:--|--:|:--|
-| DJ Moore `BUF` **[Questionable (Knee)]** | 12.3 | `███████░░░░░` |
 | Breece Hall `NYJ` | 12.3 | `███████░░░░░` |
-| Emeka Egbuka `TB` | 9.5 | `█████░░░░░░░` |
-| Hunter Henry `NE` | 8.6 | `█████░░░░░░░` |
-| CJ Daniels `LAR` `depth: RWR3` | 4.8 | `███░░░░░░░░░` |
+| DJ Moore `BUF` | 10.0 | `█████░░░░░░░` |
+| Emeka Egbuka `TB` | 9.6 | `█████░░░░░░░` |
+| Hunter Henry `NE` | 8.8 | `█████░░░░░░░` |
+| CJ Daniels `LAR` `depth: RWR2` | 5.3 | `███░░░░░░░░░` |
 
 ---
 
@@ -52,15 +54,15 @@
 
 | | |
 |:--|:--|
-| Do it | bid $1 before Wednesday ~3am ET |
-| Market | always another one available next week -- never pay real money (111,885 adds in the last day) |
-| Gain | **+4.8 pts** over weeks 12-15 (+1.8 this week) |
-| Points by week | wk12 7.8, wk13 7.7, wk14 6.7, wk15 7.3 vs. Buffalo Bills: wk12 6.0, wk13 6.9, wk14 5.8, wk15 6.0 |
+| Do it | add now as a free agent (if he's on waivers, bid $1) |
+| Market | always another one available next week -- never pay real money (93,410 adds in the last day) |
+| Gain | **+4.1 pts** over weeks 12-15 (+1.9 this week) |
+| Points by week | wk12 7.8, wk13 8.7, wk14 6.7, wk15 7.3 vs. Buffalo Bills: wk12 5.9, wk13 8.6, wk14 5.8, wk15 6.0 |
 
 **Why:**
-- Improves this week's lineup by 1.8 pts.
-- Tampa Bay Buccaneers projects 29.5 pts over weeks 12-15 (wk12 7.8, wk13 7.7, wk14 6.7, wk15 7.3).
-- Added in 111,885 Sleeper leagues in the last day -- a popular streaming pick for the matchups ahead.
+- Improves this week's lineup by 1.9 pts.
+- Tampa Bay Buccaneers projects 30.5 pts over weeks 12-15 (wk12 7.8, wk13 8.7, wk14 6.7, wk15 7.3).
+- Added in 93,410 Sleeper leagues in the last day -- a popular streaming pick for the matchups ahead.
 - Cut Buffalo Bills: he'd start 4 of the next 4 weeks, but the new player scores more over that stretch.
 
 
@@ -72,34 +74,34 @@ The best available at each position, over weeks 12-15. **Gain** is what he'd add
 
 | Pos | Player | Pts (4 wk) | Gain | Would replace | Adds today |
 |:--|:--|--:|--:|:--|--:|
-| QB | Bo Nix `DEN` | 70.9 | +0.0 | -- | -- |
-| QB | Baker Mayfield `TB` | 64.6 | +0.0 | -- | -- |
-| QB | Cam Ward `TEN` | 61.8 | +0.0 | -- | -- |
-| RB | Quinshon Judkins `CLE` | 47.8 | +0.0 | -- | 12,726 |
-| RB | Aaron Jones Sr. `MIN` | 43.4 | +0.0 | -- | 10,881 |
-| RB | Jordan Mason `MIN` | 41.9 | +0.0 | -- | 14,260 |
-| WR | KC Concepcion Jr. `CLE` | 43.7 | +0.0 | -- | 60,705 |
-| WR | Caleb Douglas `MIA` | 39.5 | +0.0 | -- | 31,704 |
-| WR | Chimere Dike `TEN` | 36.1 | +0.0 | -- | 219,888 |
-| TE | Kyle Pitts Sr. `ATL` | 37.1 | **+2.1** | Emeka Egbuka | 33,817 |
-| TE | Juwan Johnson `NO` | 33.1 | **+1.1** | Emeka Egbuka | -- |
-| TE | AJ Barner `SEA` | 30.7 | +0.6 | Emeka Egbuka | -- |
-| K | Dominic Zvada `NYG` | 29.4 | +0.9 | Ka'imi Fairbairn | 10,894 |
-| K | Drew Stevens `WAS` | 28.8 | +0.3 | Ka'imi Fairbairn | 28,020 |
-| K | Evan McPherson `CIN` | 28.0 | -0.4 | -- | -- |
-| DEF | Tampa Bay Buccaneers `TB` | 29.5 | **+4.8** | Buffalo Bills | 111,885 |
-| DEF | Cleveland Browns `CLE` | 27.8 | **+3.1** | Buffalo Bills | 188,405 |
-| DEF | San Francisco 49ers `SF` | 27.5 | **+2.8** | Buffalo Bills | 44,967 |
+| QB | Bo Nix `DEN` | 69.8 | +0.0 | -- | -- |
+| QB | Sam Darnold `SEA` | 68.0 | +0.0 | -- | 30,531 |
+| QB | Baker Mayfield `TB` | 64.3 | +0.0 | -- | -- |
+| RB | Jordan Mason `MIN` | 41.8 | +0.0 | -- | 33,020 |
+| RB | Samaje Perine `CIN` | 36.1 | +0.0 | -- | 177,304 |
+| RB | Dylan Sampson `CLE` | 34.8 | +0.0 | -- | 93,355 |
+| WR | KC Concepcion Jr. `CLE` | 43.0 | +0.0 | -- | 53,118 |
+| WR | Caleb Douglas `MIA` | 38.2 | +0.0 | -- | 39,576 |
+| WR | Chimere Dike `TEN` | 36.0 | +0.0 | -- | 161,595 |
+| TE | Kyle Pitts Sr. `ATL` | 36.8 | **+2.4** | Emeka Egbuka | 31,339 |
+| TE | Juwan Johnson `NO` | 32.9 | **+1.5** | Emeka Egbuka | -- |
+| TE | AJ Barner `SEA` | 31.0 | **+1.4** | Emeka Egbuka | 14,088 |
+| K | Drew Stevens `WAS` | 29.0 | +0.5 | Ka'imi Fairbairn | 41,524 |
+| K | Dominic Zvada `NYG` | 29.0 | +0.5 | Ka'imi Fairbairn | 21,907 |
+| K | Evan McPherson `CIN` | 28.3 | -0.2 | -- | -- |
+| DEF | Tampa Bay Buccaneers `TB` | 30.5 | **+4.1** | Buffalo Bills | 93,410 |
+| DEF | San Francisco 49ers `SF` | 29.8 | **+3.5** | Buffalo Bills | 33,876 |
+| DEF | Washington Commanders `WAS` | 27.7 | **+1.3** | Buffalo Bills | 619,668 |
 
 **Who everyone else is adding** -- usually a role change or an injury ahead of him on the depth chart:
 
 | Pos | Player | Pts (4 wk) | Gain | Adds today |
 |:--|:--|--:|--:|--:|
-| RB | Chris Rodriguez Jr. `JAX` | 25.7 | +0.0 | 826,596 |
-| DEF | Washington Commanders `WAS` | 27.4 | **+2.7** | 510,678 |
-| RB | Justice Hill `BAL` | 20.2 | +0.0 | 363,672 |
-| RB | Jacory Croskey-Merritt `WAS` | 28.7 | +0.0 | 328,599 |
-| DEF | New York Giants `NYG` | 26.2 | **+1.5** | 314,332 |
+| DEF | Washington Commanders `WAS` | 27.7 | **+1.3** | 619,668 |
+| QB | Deshaun Watson `CLE` | 61.0 | +0.0 | 361,752 |
+| WR | Konata Mumpfield `LAR` **[already played this week]** | 16.9 | +0.0 | 280,503 |
+| RB | Justice Hill `BAL` | 21.5 | +0.0 | 253,935 |
+| DEF | New York Giants `NYG` | 26.0 | -0.4 | 201,784 |
 
 ---
 
@@ -109,21 +111,21 @@ Facing **tiososa**.
 
 | | Projected | |
 |:--|--:|:--|
-| **You** (best lineup) | **120.9** | `████████████` |
-| **tiososa** (as set) | **108.1** | `███████████░` |
+| **You** (best lineup) | **119.7** | `████████████` |
+| **tiososa** (as set) | **110.6** | `███████████░` |
 
-You're projected to **win by 12.8**.
+You're projected to **win by 9.1**.
 
 **tiososa's currently-set starters**
 
 | Player | Proj |
 |:--|--:|
-| Brock Purdy (QB, SF) | 16.4 |
-| D'Andre Swift (RB, CHI) | 16.5 |
-| Kyle Monangai (RB, CHI) | 7.2 |
-| Ja'Marr Chase (WR, CIN) | 20.0 |
-| George Pickens (WR, DAL) | 13.7 |
-| Brenton Strange (TE, JAX) | 10.3 |
-| Xavier Hutchinson (WR, HOU) | 8.1 |
-| Cairo Santos (K, CHI) | 6.8 |
-| Jacksonville Jaguars (DEF, JAX) | 9.2 |
+| Jared Goff (QB, DET) | 20.4 |
+| D'Andre Swift (RB, CHI) | 14.9 |
+| Kyren Williams (RB, LAR) | 14.7 |
+| Ja'Marr Chase (WR, CIN) | 19.3 |
+| George Pickens (WR, DAL) | 14.9 |
+| Brenton Strange (TE, JAX) | 10.6 |
+| Christian Watson (WR, GB) **[Out (Concussion)]** | 0.0 |
+| Jason Sanders (K, NYJ) | 6.4 |
+| Jacksonville Jaguars (DEF, JAX) | 9.4 |
