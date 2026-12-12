@@ -1,11 +1,11 @@
 # Week 14 Brief
 
-`Last successful run: 2026-12-10 23:09 UTC`
+`Last successful run: 2026-12-12 22:29 UTC`
 
 > [!IMPORTANT]
 > **Do this:**
 >
-> 1. **Start Jayden Daniels** instead of Cam Ward -- Jayden Daniels projects 17.6 vs. 16.7 for Cam Ward.
+> 1. **Start Jayden Daniels** instead of Cam Ward -- Jayden Daniels projects 17.6 vs. 16.6 for Cam Ward.
 
 ---
 
@@ -13,9 +13,7 @@
 
 **Changes to make in Sleeper**
 
-- **Start Jayden Daniels** (QB), **bench Cam Ward** -- Jayden Daniels projects 17.6 vs. 16.7 for Cam Ward.
-
-*Worth only +0.9 pts -- inside projection noise. Make it if you're already in the app, skip it if you're not.*
+- **Start Jayden Daniels** (QB), **bench Cam Ward** -- Jayden Daniels projects 17.6 vs. 16.6 for Cam Ward.
 
 **Best lineup: 124.0 pts**
 
@@ -25,9 +23,9 @@
 | **RB** | Ashton Jeanty `LV` | **15.6** | `██████████░░` |
 | **RB** | Chuba Hubbard `CAR` | **19.3** | `████████████` |
 | **WR** | DJ Moore `BUF` | **12.4** | `████████░░░░` |
-| **WR** | Drake London `ATL` | **14.4** | `█████████░░░` |
-| **TE** | Tyler Warren `IND` | **10.4** | `██████░░░░░░` |
-| **FLEX** | Bijan Robinson `ATL` | **19.3** | `████████████` |
+| **WR** | Drake London `ATL` | **14.1** | `█████████░░░` |
+| **TE** | Tyler Warren `IND` | **10.3** | `██████░░░░░░` |
+| **FLEX** | Bijan Robinson `ATL` | **19.6** | `████████████` |
 | **K** | Ka'imi Fairbairn `HOU` | **7.1** | `████░░░░░░░░` |
 | **DEF** | Carolina Panthers `CAR` | **7.9** | `█████░░░░░░░` |
 
@@ -35,11 +33,11 @@
 
 | Player | Proj | |
 |:--|--:|:--|
-| Cam Ward `TEN` | 16.7 | `██████████░░` |
-| Stefon Diggs `WAS` | 11.9 | `███████░░░░░` |
+| Cam Ward `TEN` | 16.6 | `██████████░░` |
+| Dylan Sampson `CLE` | 12.3 | `███████░░░░░` |
+| Stefon Diggs `WAS` | 12.0 | `███████░░░░░` |
 | Breece Hall `NYJ` | 11.4 | `███████░░░░░` |
-| Emeka Egbuka `TB` | 10.5 | `███████░░░░░` |
-| Tampa Bay Buccaneers `TB` | 6.4 | `████░░░░░░░░` |
+| Emeka Egbuka `TB` | 10.4 | `██████░░░░░░` |
 
 ---
 
@@ -57,34 +55,34 @@ The best available at each position, over weeks 14-17. **Gain** is what he'd add
 
 | Pos | Player | Pts (4 wk) | Gain | Would replace | Adds today |
 |:--|:--|--:|--:|:--|--:|
-| QB | Fernando Mendoza `LV` | 71.0 | **+1.8** | Emeka Egbuka | 175,432 |
-| QB | Geno Smith `NYJ` | 69.2 | +0.6 | Emeka Egbuka | 19,820 |
-| QB | Bo Nix `DEN` | 64.2 | +0.0 | -- | 16,080 |
-| RB | Samaje Perine `CIN` | 38.3 | +0.0 | -- | 12,836 |
-| RB | Jordan Mason `MIN` | 37.9 | +0.0 | -- | 10,145 |
-| RB | RJ Harvey `DEN` | 36.9 | +0.0 | -- | 18,916 |
-| WR | Caleb Douglas `MIA` | 41.7 | +0.0 | -- | 27,368 |
-| WR | Jordan Addison `MIN` | 39.8 | +0.0 | -- | 137,646 |
-| WR | Tre Tucker `LV` | 38.4 | +0.0 | -- | 57,030 |
+| QB | Fernando Mendoza `LV` | 70.9 | **+1.7** | Dylan Sampson | 44,176 |
+| QB | Geno Smith `NYJ` | 69.1 | +0.4 | Dylan Sampson | 4,960 |
+| QB | Bo Nix `DEN` | 64.1 | +0.0 | -- | 3,252 |
+| RB | Samaje Perine `CIN` | 38.5 | +0.0 | -- | 4,708 |
+| RB | RJ Harvey `DEN` | 36.8 | +0.0 | -- | 3,704 |
+| RB | Rico Dowdle `PIT` | 36.0 | +0.0 | -- | 3,020 |
+| WR | Caleb Douglas `MIA` | 40.8 | +0.0 | -- | 11,128 |
+| WR | Tre Tucker `LV` | 39.0 | +0.0 | -- | 31,194 |
+| WR | Devaughn Vele `NO` | 35.7 | +0.0 | -- | 10,731 |
 | TE | Kyle Pitts Sr. `ATL` | 35.0 | +0.0 | -- | -- |
-| TE | Hunter Henry `NE` | 33.5 | +0.0 | -- | 17,691 |
 | TE | Dalton Schultz `HOU` | 32.2 | +0.0 | -- | -- |
+| TE | Pat Freiermuth `PIT` | 31.9 | +0.0 | -- | -- |
 | K | Evan McPherson `CIN` | 29.0 | **+1.7** | Ka'imi Fairbairn | -- |
-| K | Justin Tucker `KC` | 28.4 | **+1.1** | Ka'imi Fairbairn | 91,326 |
+| K | Justin Tucker `KC` | 28.4 | **+1.1** | Ka'imi Fairbairn | 21,348 |
 | K | Dominic Zvada `NYG` | 27.3 | -0.1 | -- | -- |
-| DEF | Jacksonville Jaguars `JAX` | 27.9 | +0.7 | Carolina Panthers | 95,004 |
-| DEF | Kansas City Chiefs `KC` | 28.0 | +0.7 | Tampa Bay Buccaneers | -- |
-| DEF | Las Vegas Raiders `LV` | 27.3 | +0.5 | Carolina Panthers | 172,572 |
+| DEF | Tampa Bay Buccaneers `TB` | 28.1 | **+2.5** | Carolina Panthers | 8,460 |
+| DEF | Kansas City Chiefs `KC` | 28.0 | **+2.5** | Carolina Panthers | -- |
+| DEF | Jacksonville Jaguars `JAX` | 27.9 | **+2.4** | Carolina Panthers | 22,716 |
 
 **Who everyone else is adding** -- usually a role change or an injury ahead of him on the depth chart:
 
 | Pos | Player | Pts (4 wk) | Gain | Adds today |
 |:--|:--|--:|--:|--:|
-| RB | Isiah Pacheco `DET` **[IR (Back)]** | 0.0 | +0.0 | 249,800 |
-| QB | Fernando Mendoza `LV` | 71.0 | **+1.8** | 175,432 |
-| DEF | Las Vegas Raiders `LV` | 27.3 | +0.5 | 172,572 |
-| RB | Audric Estime `NO` | 33.0 | +0.0 | 143,748 |
-| WR | Jordan Addison `MIN` | 39.8 | +0.0 | 137,646 |
+| RB | Raheim Sanders `CLE` | 13.6 | +0.0 | 551,176 |
+| RB | Isiah Pacheco `DET` | 7.2 | +0.0 | 54,552 |
+| QB | Fernando Mendoza `LV` | 70.9 | **+1.7** | 44,176 |
+| RB | Jaylen Wright `MIA` | 12.3 | +0.0 | 39,388 |
+| DEF | Las Vegas Raiders `LV` | 27.3 | **+1.8** | 38,076 |
 
 ---
 
@@ -95,20 +93,20 @@ Facing **ASTRONUTZ69**.
 | | Projected | |
 |:--|--:|:--|
 | **You** (best lineup) | **124.0** | `████████████` |
-| **ASTRONUTZ69** (as set) | **114.9** | `███████████░` |
+| **ASTRONUTZ69** (as set) | **102.8** | `██████████░░` |
 
-You're projected to **win by 9.1**.
+You're projected to **win by 21.2**.
 
 **ASTRONUTZ69's currently-set starters**
 
 | Player | Proj |
 |:--|--:|
-| Patrick Mahomes (QB, KC) | 19.9 |
-| Bucky Irving (RB, TB) | 19.2 |
-| Quinshon Judkins (RB, CLE) **[Questionable (Concussion)]** | 11.3 |
+| Patrick Mahomes (QB, KC) | 20.0 |
+| Bucky Irving (RB, TB) | 19.8 |
+| Quinshon Judkins (RB, CLE) **[Out (Concussion)]** | 0.0 |
 | Justin Jefferson (WR, MIN) | 18.2 |
-| Rome Odunze (WR, CHI) | 13.4 |
-| Harold Fannin Jr. (TE, CLE) **[Questionable (Groin)]** | 10.3 |
-| Jakobi Meyers (WR, JAX) **[Questionable (Ankle)]** | 8.1 |
+| Rome Odunze (WR, CHI) | 11.9 |
+| Harold Fannin Jr. (TE, CLE) | 10.1 |
+| Jakobi Meyers (WR, JAX) | 8.2 |
 | Cam Little (K, JAX) | 6.8 |
 | Denver Broncos (DEF, DEN) | 7.8 |
