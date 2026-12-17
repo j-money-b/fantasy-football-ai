@@ -1,14 +1,11 @@
 # Week 15 Brief
 
-`Last successful run: 2026-12-16 02:28 UTC`
+`Last successful run: 2026-12-17 13:29 UTC`
 
 > [!IMPORTANT]
 > **Do this:**
 >
-> 1. **Start Jayden Daniels** instead of Cam Ward -- Jayden Daniels projects 19.3 vs. 17.3 for Cam Ward.
-> 2. **Add Tampa Bay Buccaneers, drop Carolina Panthers** -- bid $1 before Wednesday ~3am ET.
->
-> *Waivers run Wednesday ~3am ET. Place these as FAAB bids in Sleeper before then -- highest bid wins, and you only pay if you win.*
+> 1. **Start Jayden Daniels** instead of Cam Ward -- Jayden Daniels projects 19.2 vs. 18.4 for Cam Ward.
 
 ---
 
@@ -16,31 +13,33 @@
 
 **Changes to make in Sleeper**
 
-- **Start Jayden Daniels** (QB), **bench Cam Ward** -- Jayden Daniels projects 19.3 vs. 17.3 for Cam Ward.
+- **Start Jayden Daniels** (QB), **bench Cam Ward** -- Jayden Daniels projects 19.2 vs. 18.4 for Cam Ward.
 
-**Best lineup: 124.6 pts**
+*Worth only +0.8 pts -- inside projection noise. Make it if you're already in the app, skip it if you're not.*
+
+**Best lineup: 131.7 pts**
 
 | Slot | Player | Proj | |
 |:--|:--|--:|:--|
-| **QB** | Jayden Daniels `WAS` | **19.3** | `████████████` |
-| **RB** | Ashton Jeanty `LV` | **12.9** | `████████░░░░` |
-| **RB** | Bijan Robinson `ATL` | **18.1** | `███████████░` |
+| **QB** | Jayden Daniels `WAS` | **19.2** | `████████████` |
+| **RB** | Ashton Jeanty `LV` | **12.7** | `████████░░░░` |
+| **RB** | Bijan Robinson `ATL` | **17.7** | `███████████░` |
 | **WR** | DJ Moore `BUF` | **14.2** | `█████████░░░` |
-| **WR** | Drake London `ATL` | **17.8** | `███████████░` |
-| **TE** | Tyler Warren `IND` | **11.2** | `███████░░░░░` |
-| **FLEX** | Chuba Hubbard `CAR` | **19.2** | `████████████` |
-| **K** | Ka'imi Fairbairn `HOU` | **7.3** | `█████░░░░░░░` |
-| **DEF** | Carolina Panthers `CAR` | **4.6** | `███░░░░░░░░░` |
+| **WR** | Drake London `ATL` | **17.6** | `███████████░` |
+| **TE** | Tyler Warren `IND` | **11.6** | `███████░░░░░` |
+| **FLEX** | Chuba Hubbard `CAR` | **19.4** | `████████████` |
+| **K** | Ka'imi Fairbairn `HOU` | **7.3** | `████░░░░░░░░` |
+| **DEF** | Kansas City Chiefs `KC` | **11.9** | `███████░░░░░` |
 
 **Bench**
 
 | Player | Proj | |
 |:--|--:|:--|
-| Cam Ward `TEN` | 17.3 | `███████████░` |
-| Breece Hall `NYJ` | 12.8 | `████████░░░░` |
-| Stefon Diggs `WAS` | 11.8 | `███████░░░░░` |
-| Emeka Egbuka `TB` | 10.1 | `██████░░░░░░` |
-| Dylan Sampson `CLE` | 8.1 | `█████░░░░░░░` |
+| Cam Ward `TEN` | 18.4 | `███████████░` |
+| Breece Hall `NYJ` | 12.5 | `████████░░░░` |
+| Stefon Diggs `WAS` | 11.7 | `███████░░░░░` |
+| Emeka Egbuka `TB` | 11.3 | `███████░░░░░` |
+| Dylan Sampson `CLE` `depth: RB2` | 8.1 | `█████░░░░░░░` |
 
 ---
 
@@ -48,21 +47,7 @@
 
 **FAAB budget left: $21** -- FAAB is your season's waiver money; each week the highest blind bid on a player wins him.
 
-### 1. Add Tampa Bay Buccaneers (DEF, TB) -- drop Carolina Panthers (DEF)
-
-| | |
-|:--|:--|
-| Do it | bid $1 before Wednesday ~3am ET |
-| Market | always another one available next week -- never pay real money (165,325 adds in the last day) |
-| Gain | **+6.2 pts** over weeks 15-17 (+4.0 this week) |
-| Points by week | wk15 8.6, wk16 7.8, wk17 6.4 vs. Carolina Panthers: wk15 4.6, wk16 6.1, wk17 6.0 |
-
-**Why:**
-- Improves this week's lineup by 4.0 pts.
-- Tampa Bay Buccaneers projects 22.8 pts over weeks 15-17 (wk15 8.6, wk16 7.8, wk17 6.4).
-- Added in 165,325 Sleeper leagues in the last day -- a popular streaming pick for the matchups ahead.
-- Cut Carolina Panthers: he'd start 3 of the next 3 weeks, but the new player scores more over that stretch.
-
+No add/drop is worth making right now: nobody on the wire would improve your lineup by more than a point a week over weeks 15-17. The full scan is below.
 
 ---
 
@@ -72,58 +57,58 @@ The best available at each position, over weeks 15-17. **Gain** is what he'd add
 
 | Pos | Player | Pts (4 wk) | Gain | Would replace | Adds today |
 |:--|:--|--:|--:|:--|--:|
-| QB | Fernando Mendoza `LV` | 55.0 | **+3.3** | Dylan Sampson | 8,552 |
-| QB | Geno Smith `NYJ` | 51.3 | +0.2 | Dylan Sampson | 61,876 |
-| QB | Justin Herbert `LAC` | 45.6 | +0.2 | Dylan Sampson | -- |
-| RB | Jawhar Jordan `HOU` | 31.7 | +0.0 | -- | -- |
-| RB | Samaje Perine `CIN` | 30.6 | +0.0 | -- | 35,908 |
-| RB | Rico Dowdle `PIT` | 29.0 | +0.0 | -- | -- |
-| WR | Jaylen Waddle `DEN` | 33.4 | +0.0 | -- | -- |
-| WR | Caleb Douglas `MIA` | 32.2 | +0.0 | -- | 42,440 |
-| WR | Jordan Addison `MIN` | 29.7 | +0.0 | -- | 61,560 |
-| TE | Kyle Pitts Sr. `ATL` | 27.1 | +0.0 | -- | 40,117 |
-| TE | Pat Freiermuth `PIT` | 25.2 | +0.0 | -- | -- |
-| TE | Hunter Henry `NE` | 23.9 | +0.0 | -- | 13,131 |
-| K | Evan McPherson `CIN` | 23.2 | **+2.4** | Ka'imi Fairbairn | 8,947 |
-| K | Justin Tucker `KC` | 21.3 | +0.5 | Ka'imi Fairbairn | 12,798 |
-| K | Dominic Zvada `NYG` | 21.2 | +0.5 | Ka'imi Fairbairn | -- |
-| DEF | Tampa Bay Buccaneers `TB` | 22.8 | **+6.2** | Carolina Panthers | 165,325 |
-| DEF | Kansas City Chiefs `KC` | 21.9 | **+5.3** | Carolina Panthers | -- |
-| DEF | New York Jets `NYJ` | 21.1 | **+4.5** | Carolina Panthers | 69,060 |
+| QB | Fernando Mendoza `LV` | 54.8 | **+3.0** | Dylan Sampson | 13,016 |
+| QB | J.J. McCarthy `NYG` | 50.0 | +0.9 | Dylan Sampson | -- |
+| QB | Justin Herbert `LAC` | 46.4 | +0.2 | Dylan Sampson | -- |
+| RB | Rico Dowdle `PIT` | 29.3 | +0.0 | -- | -- |
+| RB | Jordan Mason `MIN` | 28.6 | +0.0 | -- | 10,060 |
+| RB | Woody Marks `HOU` | 28.6 | +0.0 | -- | -- |
+| WR | Jaylen Waddle `DEN` | 33.9 | +0.0 | -- | -- |
+| WR | Caleb Douglas `MIA` | 32.1 | +0.0 | -- | 27,424 |
+| WR | Tre Tucker `LV` | 29.7 | +0.0 | -- | 17,874 |
+| TE | Brenton Strange `JAX` | 30.1 | +0.0 | -- | 36,774 |
+| TE | Kyle Pitts Sr. `ATL` | 26.7 | +0.0 | -- | 25,991 |
+| TE | Pat Freiermuth `PIT` | 26.2 | +0.0 | -- | -- |
+| K | Justin Tucker `KC` | 21.3 | +0.6 | Ka'imi Fairbairn | 20,130 |
+| K | Trey Smack `GB` | 20.3 | -0.4 | -- | 32,160 |
+| K | Drew Stevens `WAS` | 20.2 | -0.5 | -- | -- |
+| DEF | New York Jets `NYJ` | 21.2 | -3.6 | -- | 68,270 |
+| DEF | Cincinnati Bengals `CIN` | 20.8 | -4.0 | -- | -- |
+| DEF | Cleveland Browns `CLE` | 20.3 | -4.5 | -- | 31,129 |
 
 **Who everyone else is adding** -- usually a role change or an injury ahead of him on the depth chart:
 
 | Pos | Player | Pts (4 wk) | Gain | Adds today |
 |:--|:--|--:|--:|--:|
-| RB | Sean Tucker `TB` | 4.6 | +0.0 | 1,467,792 |
-| RB | Raheim Sanders `CLE` | 12.3 | +0.0 | 1,065,784 |
-| WR | Ted Hurst III `TB` | 22.1 | +0.0 | 551,238 |
-| RB | Josh Williams `TB` | 7.1 | +0.0 | 398,511 |
-| TE | Tommy Tremble `CAR` | 16.5 | +0.0 | 346,528 |
+| RB | Josh Williams `TB` | 16.0 | +0.0 | 1,826,622 |
+| WR | Ted Hurst III `TB` | 23.5 | +0.0 | 296,142 |
+| WR | Quentin Johnston `LAC` | 25.5 | +0.0 | 191,275 |
+| TE | Tommy Tremble `CAR` | 16.6 | +0.0 | 157,568 |
+| TE | Tyler Higbee `LAR` | 19.0 | +0.0 | 118,638 |
 
 ---
 
 ## Matchup -- Week 15
 
-Facing **certifiedtortapounda**.
+Facing **ASTRONUTZ69**.
 
 | | Projected | |
 |:--|--:|:--|
-| **You** (best lineup) | **124.6** | `████████████` |
-| **certifiedtortapounda** (as set) | **102.6** | `██████████░░` |
+| **You** (best lineup) | **131.7** | `████████████` |
+| **ASTRONUTZ69** (as set) | **116.4** | `███████████░` |
 
-You're projected to **win by 22.0**.
+You're projected to **win by 15.3**.
 
-**certifiedtortapounda's currently-set starters**
+**ASTRONUTZ69's currently-set starters**
 
 | Player | Proj |
 |:--|--:|
-| Josh Allen (QB, BUF) | 23.4 |
-| Isiah Pacheco (RB, DET) | 2.2 |
-| Derrick Henry (RB, BAL) | 13.2 |
-| Tee Higgins (WR, CIN) | 17.4 |
-| Garrett Wilson (WR, NYJ) | 14.9 |
-| Sam LaPorta (TE, DET) | 9.9 |
-| Marvin Harrison Jr. (WR, HOU) | 7.2 |
-| Chase McLaughlin (K, TB) | 6.5 |
-| Houston Texans (DEF, HOU) | 7.7 |
+| Baker Mayfield (QB, TB) | 18.4 |
+| Jonathan Taylor (RB, IND) | 19.6 |
+| Jaylen Warren (RB, PIT) | 11.7 |
+| Justin Jefferson (WR, MIN) | 18.3 |
+| Rome Odunze (WR, CHI) | 13.9 |
+| Harold Fannin Jr. (TE, CLE) **[Questionable (Groin)]** | 10.8 |
+| Jakobi Meyers (WR, JAX) | 8.0 |
+| Cam Little (K, JAX) | 6.4 |
+| Green Bay Packers (DEF, GB) | 9.3 |
