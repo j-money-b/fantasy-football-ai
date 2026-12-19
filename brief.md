@@ -1,33 +1,27 @@
 # Week 15 Brief
 
-`Last successful run: 2026-12-17 13:29 UTC`
+`Last successful run: 2026-12-19 12:33 UTC`
 
-> [!IMPORTANT]
-> **Do this:**
->
-> 1. **Start Jayden Daniels** instead of Cam Ward -- Jayden Daniels projects 19.2 vs. 18.4 for Cam Ward.
+> [!NOTE]
+> **Nothing to do this week.** Your best lineup is set and nothing on the wire beats your roster.
 
 ---
 
 ## Set your lineup
 
-**Changes to make in Sleeper**
+Your lineup in Sleeper is already the best one you can set.
 
-- **Start Jayden Daniels** (QB), **bench Cam Ward** -- Jayden Daniels projects 19.2 vs. 18.4 for Cam Ward.
-
-*Worth only +0.8 pts -- inside projection noise. Make it if you're already in the app, skip it if you're not.*
-
-**Best lineup: 131.7 pts**
+**Best lineup: 132.5 pts**
 
 | Slot | Player | Proj | |
 |:--|:--|--:|:--|
-| **QB** | Jayden Daniels `WAS` | **19.2** | `████████████` |
-| **RB** | Ashton Jeanty `LV` | **12.7** | `████████░░░░` |
-| **RB** | Bijan Robinson `ATL` | **17.7** | `███████████░` |
-| **WR** | DJ Moore `BUF` | **14.2** | `█████████░░░` |
-| **WR** | Drake London `ATL` | **17.6** | `███████████░` |
-| **TE** | Tyler Warren `IND` | **11.6** | `███████░░░░░` |
-| **FLEX** | Chuba Hubbard `CAR` | **19.4** | `████████████` |
+| **QB** | Cam Ward `TEN` | **18.2** | `███████████░` |
+| **RB** | Ashton Jeanty `LV` | **13.6** | `████████░░░░` |
+| **RB** | Bijan Robinson `ATL` | **17.6** | `██████████░░` |
+| **WR** | DJ Moore `BUF` | **14.1** | `████████░░░░` |
+| **WR** | Drake London `ATL` | **17.6** | `██████████░░` |
+| **TE** | Tyler Warren `IND` | **11.5** | `███████░░░░░` |
+| **FLEX** | Chuba Hubbard `CAR` | **20.6** | `████████████` |
 | **K** | Ka'imi Fairbairn `HOU` | **7.3** | `████░░░░░░░░` |
 | **DEF** | Kansas City Chiefs `KC` | **11.9** | `███████░░░░░` |
 
@@ -35,11 +29,11 @@
 
 | Player | Proj | |
 |:--|--:|:--|
-| Cam Ward `TEN` | 18.4 | `███████████░` |
-| Breece Hall `NYJ` | 12.5 | `████████░░░░` |
-| Stefon Diggs `WAS` | 11.7 | `███████░░░░░` |
+| Jayden Daniels `WAS` | 18.0 | `██████████░░` |
+| Stefon Diggs `WAS` | 11.8 | `███████░░░░░` |
 | Emeka Egbuka `TB` | 11.3 | `███████░░░░░` |
-| Dylan Sampson `CLE` `depth: RB2` | 8.1 | `█████░░░░░░░` |
+| Dylan Sampson `CLE` `depth: RB2` | 10.3 | `██████░░░░░░` |
+| Cincinnati Bengals `CIN` | 6.0 | `████░░░░░░░░` |
 
 ---
 
@@ -57,34 +51,34 @@ The best available at each position, over weeks 15-17. **Gain** is what he'd add
 
 | Pos | Player | Pts (4 wk) | Gain | Would replace | Adds today |
 |:--|:--|--:|--:|:--|--:|
-| QB | Fernando Mendoza `LV` | 54.8 | **+3.0** | Dylan Sampson | 13,016 |
-| QB | J.J. McCarthy `NYG` | 50.0 | +0.9 | Dylan Sampson | -- |
-| QB | Justin Herbert `LAC` | 46.4 | +0.2 | Dylan Sampson | -- |
-| RB | Rico Dowdle `PIT` | 29.3 | +0.0 | -- | -- |
-| RB | Jordan Mason `MIN` | 28.6 | +0.0 | -- | 10,060 |
-| RB | Woody Marks `HOU` | 28.6 | +0.0 | -- | -- |
-| WR | Jaylen Waddle `DEN` | 33.9 | +0.0 | -- | -- |
-| WR | Caleb Douglas `MIA` | 32.1 | +0.0 | -- | 27,424 |
-| WR | Tre Tucker `LV` | 29.7 | +0.0 | -- | 17,874 |
-| TE | Brenton Strange `JAX` | 30.1 | +0.0 | -- | 36,774 |
-| TE | Kyle Pitts Sr. `ATL` | 26.7 | +0.0 | -- | 25,991 |
-| TE | Pat Freiermuth `PIT` | 26.2 | +0.0 | -- | -- |
-| K | Justin Tucker `KC` | 21.3 | +0.6 | Ka'imi Fairbairn | 20,130 |
-| K | Trey Smack `GB` | 20.3 | -0.4 | -- | 32,160 |
-| K | Drew Stevens `WAS` | 20.2 | -0.5 | -- | -- |
-| DEF | New York Jets `NYJ` | 21.2 | -3.6 | -- | 68,270 |
-| DEF | Cincinnati Bengals `CIN` | 20.8 | -4.0 | -- | -- |
-| DEF | Cleveland Browns `CLE` | 20.3 | -4.5 | -- | 31,129 |
+| QB | Fernando Mendoza `LV` | 54.8 | **+3.1** | Jayden Daniels | 11,128 |
+| QB | J.J. McCarthy `NYG` | 50.0 | +0.9 | Jayden Daniels | 2,958 |
+| QB | Spencer Rattler `NO` | 46.5 | +0.0 | Dylan Sampson | 24,168 |
+| RB | Bucky Irving `TB` **[Out (Ankle)]** | 33.8 | **+2.1** | Dylan Sampson | -- |
+| RB | Breece Hall `NYJ` | 35.6 | +0.0 | -- | -- |
+| RB | Rico Dowdle `PIT` | 30.9 | +0.0 | -- | 4,560 |
+| WR | Caleb Douglas `MIA` | 31.7 | +0.0 | -- | 14,896 |
+| WR | Tre Tucker `LV` | 30.0 | +0.0 | -- | 8,376 |
+| WR | Jordan Addison `MIN` | 29.6 | +0.0 | -- | 10,656 |
+| TE | Brenton Strange `JAX` | 27.6 | +0.0 | -- | 8,010 |
+| TE | Kyle Pitts Sr. `ATL` | 26.7 | +0.0 | -- | 5,341 |
+| TE | Jake Ferguson `DAL` | 26.0 | +0.0 | -- | 3,895 |
+| K | Justin Tucker `KC` | 21.1 | +0.5 | Ka'imi Fairbairn | 6,924 |
+| K | Drew Stevens `WAS` | 20.2 | -0.4 | -- | -- |
+| K | Trey Smack `GB` | 20.1 | -0.5 | -- | 7,984 |
+| DEF | New Orleans Saints `NO` | 20.1 | +0.3 | Cincinnati Bengals | 10,185 |
+| DEF | Baltimore Ravens `BAL` | 19.7 | +0.0 | Cincinnati Bengals | 3,810 |
+| DEF | New York Jets `NYJ` | 21.2 | -0.4 | -- | 13,470 |
 
 **Who everyone else is adding** -- usually a role change or an injury ahead of him on the depth chart:
 
 | Pos | Player | Pts (4 wk) | Gain | Adds today |
 |:--|:--|--:|--:|--:|
-| RB | Josh Williams `TB` | 16.0 | +0.0 | 1,826,622 |
-| WR | Ted Hurst III `TB` | 23.5 | +0.0 | 296,142 |
-| WR | Quentin Johnston `LAC` | 25.5 | +0.0 | 191,275 |
-| TE | Tommy Tremble `CAR` | 16.6 | +0.0 | 157,568 |
-| TE | Tyler Higbee `LAR` | 19.0 | +0.0 | 118,638 |
+| TE | Tommy Tremble `CAR` | 21.1 | +0.0 | 261,896 |
+| RB | Josh Williams `TB` | 13.2 | +0.0 | 229,545 |
+| QB | Quinn Ewers `JAX` | 12.3 | +0.0 | 143,712 |
+| RB | Emanuel Wilson `SEA` | 16.3 | +0.0 | 87,525 |
+| WR | Ted Hurst III `TB` | 23.6 | +0.0 | 56,802 |
 
 ---
 
@@ -94,21 +88,21 @@ Facing **ASTRONUTZ69**.
 
 | | Projected | |
 |:--|--:|:--|
-| **You** (best lineup) | **131.7** | `████████████` |
-| **ASTRONUTZ69** (as set) | **116.4** | `███████████░` |
+| **You** (best lineup) | **132.5** | `████████████` |
+| **ASTRONUTZ69** (as set) | **120.7** | `███████████░` |
 
-You're projected to **win by 15.3**.
+You're projected to **win by 11.8**.
 
 **ASTRONUTZ69's currently-set starters**
 
 | Player | Proj |
 |:--|--:|
-| Baker Mayfield (QB, TB) | 18.4 |
-| Jonathan Taylor (RB, IND) | 19.6 |
-| Jaylen Warren (RB, PIT) | 11.7 |
-| Justin Jefferson (WR, MIN) | 18.3 |
-| Rome Odunze (WR, CHI) | 13.9 |
-| Harold Fannin Jr. (TE, CLE) **[Questionable (Groin)]** | 10.8 |
-| Jakobi Meyers (WR, JAX) | 8.0 |
-| Cam Little (K, JAX) | 6.4 |
+| Patrick Mahomes (QB, KC) | 17.9 |
+| Jonathan Taylor (RB, IND) | 19.2 |
+| Jaylen Warren (RB, PIT) | 13.6 |
+| Justin Jefferson (WR, MIN) | 18.9 |
+| Rome Odunze (WR, CHI) | 13.8 |
+| Harold Fannin Jr. (TE, CLE) | 10.8 |
+| Braelon Allen (RB, NYJ) | 11.0 |
+| Cam Little (K, JAX) | 6.3 |
 | Green Bay Packers (DEF, GB) | 9.3 |
